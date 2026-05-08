@@ -1,0 +1,7 @@
+*.asv
+*.autosave
+slprj/
+*.slxc
+*.mex*
+*.log
+*.tmp
